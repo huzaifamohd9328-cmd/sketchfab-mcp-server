@@ -1,10 +1,11 @@
+
 {
   "compilerOptions": {
     "target": "ES2022",
     "lib": ["ES2022"],
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
-    "rootDir": "src",
+    "rootDir": "scr",
     "outDir": "build",
     "types": ["node"],
     "strict": true,
@@ -16,6 +17,6 @@
     "resolveJsonModule": true,
     "sourceMap": true
   },
-  "include": ["src/**/*.ts"],
+  "include": ["scr/**/*.ts"],
   "exclude": ["node_modules", "build"]
 }
