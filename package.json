@@ -10,7 +10,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
-    "dev": "tsx src/index.ts",
+    "dev": "tsx scr/index.ts",
     "prepublishOnly": "npm run build",
     "start:http": "MCP_TRANSPORT=http node build/index.js"
   },
