@@ -1,35 +1,23 @@
+
 {
   "name": "mcp-server-sketchfab",
   "version": "1.0.0",
-  "description": "Model Context Protocol server for searching, browsing, and downloading 3D models from Sketchfab via Cursor, Claude Desktop, and other MCP clients.",
+  "description": "Model Context Protocol server for searching, browsing, and downloading 3D models from Sketchfab.",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "main": "./build/index.js",
   "bin": {
     "mcp-server-sketchfab": "./build/index.js"
   },
   "scripts": {
     "build": "tsc",
-    "start": "node build/index.js",
+    "start": "MCP_TRANSPORT=http node build/index.js",
     "dev": "tsx scr/index.ts",
     "prepublishOnly": "npm run build",
     "start:http": "MCP_TRANSPORT=http node build/index.js"
   },
-  "keywords": [
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "sketchfab",
-    "3d",
-    "3d-models",
-    "3d-assets",
-    "gltf",
-    "glb",
-    "usdz",
-    "cursor",
-    "claude",
-    "ai-assistant",
-    "stdio"
-  ],
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "adm-zip": "^0.5.17",
@@ -42,8 +30,8 @@
     "@types/adm-zip": "^0.5.7",
     "@types/node": "^22.15.0",
     "@types/yargs": "^17.0.33",
+    "@types/express": "^5.0.0",
     "tsx": "^4.22.4",
-    "typescript": "^5.8.3",
-    "@types/express": "^5.0.0"
+    "typescript": "^5.8.3"
   }
 }
